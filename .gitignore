@@ -1,0 +1,16 @@
+# Secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
